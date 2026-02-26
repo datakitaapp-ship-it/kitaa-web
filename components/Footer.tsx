@@ -25,11 +25,40 @@ const Footer = () => {
         >
           Download App
         </button>
-        <img
+        {/* <img
           alt="download"
           src="/GoogleApple.png"
           className=" object-cover mt-10"
-        />
+        /> */}
+        <div className="flex items-center justify-center gap-4 mt-6">
+          <div className="flex items-center gap-6">
+            <a
+              href="https://apps.apple.com/us/app/kita-plans-places-peeps/id6749225252"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-transform duration-300 hover:scale-105"
+            >
+              <img
+                src="/apple2.png"
+                alt="Download on App Store"
+                className="h-16 object-contain"
+              />
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.kita_traveler"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-transform duration-300 hover:scale-105"
+            >
+              <img
+                src="/google2.png"
+                alt="Download on Google Play"
+                className="h-16 object-contain"
+              />
+            </a>
+          </div>
+        </div>
         <h1 className="text-[15rem] sm:text-[30rem]  font-semibold text-start text-[#4d5959]  italic absolute -bottom-10 sm:-bottom-42 -z-10 -left-10 ">
           KITA
         </h1>
